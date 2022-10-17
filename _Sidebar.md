@@ -9,5 +9,5 @@
 ------------------
 ### Sprint 3
 ------------------
-### Sesiones Semanales de equipo
+### [Sesiones Semanales de equipo](bitacora-semanal)
 ------------------
