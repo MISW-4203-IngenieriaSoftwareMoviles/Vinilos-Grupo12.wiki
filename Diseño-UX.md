@@ -1,0 +1,1 @@
+[Ver Mockup en Figmap](https://www.figma.com/file/Yg6vNEWJ7RLoJdV8TQN8YQ/proyectoDesarrolloMobiles?node-id=1%3A5)
