@@ -8,3 +8,6 @@
 ### Sprint 2
 ------------------
 ### Sprint 3
+------------------
+### Sesiones Semanales de equipo
+------------------
