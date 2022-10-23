@@ -1,5 +1,7 @@
 ## Product Backlog
 
+* **NOTA:** El cálculo de puntos de Historias de usuario se realizaron con Planning Pocker, para la estimación de la historia base se encuentra en en enlace de calculo de velocidad
+
 | Id | Nombre | Resumen | Responsable | Revisión | PHUs |
 |----|--------|--------|----------------|------|----|
 | [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Jenny Idárraga | Sara Ramírez | 8 |
