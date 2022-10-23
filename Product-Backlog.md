@@ -1,6 +1,6 @@
 ## Product Backlog
 
-* **NOTA:** El cálculo de puntos de Historias de usuario se realizaron con Planning Pocker, para la estimación de la historia base se encuentra en en enlace de calculo de velocidad
+* **NOTA:** El cálculo de puntos de Historias de usuario se realizaron con Planning Pocker en conjunto con el equipo, para la estimación de la historia base se encuentra en en enlace de calculo de velocidad
 
 | Id | Nombre | Resumen | Responsable | Revisión | PHUs |
 |----|--------|--------|----------------|------|----|
