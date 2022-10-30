@@ -10,11 +10,11 @@
 
 * [Retrospectiva Inception](https://miro.com/app/board/uXjVPJh8fv0=/)
 * Diseño Arquitectónico
-  * [Diagram de Arquitectura](diagrama-arquitectura)
-  * [Diagram de Contexto](diagrama-contexto)
-  * [Diagram de Componentes](diagrama-componentes)
-  * [Diagram de Despliegue](diagrama-despliegue)
-  * [Diagram de componentes](diagrama-dominio)
+  * [Diagrama de Arquitectura](diagrama-arquitectura)
+  * [Diagrama de Contexto](diagrama-contexto)
+  * [Diagrama de Componentes](diagrama-componentes)
+  * [Diagrama de Despliegue](diagrama-despliegue)
+  * [Diagrama de componentes](diagrama-dominio)
 
 ------------------
 ### Sprint 2
