@@ -14,7 +14,7 @@
   * [Diagrama de Contexto](diagrama-contexto)
   * [Diagrama de Componentes](diagrama-componentes)
   * [Diagrama de Despliegue](diagrama-despliegue)
-  * [Diagrama de Dominio](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/blob/main/imagenes/ConceptualModel.png)
+  * [Diagrama de Dominio](diagram-dominio)
 
 ------------------
 ### Sprint 2
