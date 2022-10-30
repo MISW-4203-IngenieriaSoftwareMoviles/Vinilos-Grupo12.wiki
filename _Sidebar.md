@@ -14,7 +14,7 @@
   * [Diagrama de Contexto](diagrama-contexto)
   * [Diagrama de Componentes](diagrama-componentes)
   * [Diagrama de Despliegue](diagrama-despliegue)
-  * [Diagrama de Dominio](diagram-dominio)
+  * [Diagrama de Dominio](diagrama-dominio)
 
 ------------------
 ### Sprint 2
