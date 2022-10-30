@@ -8,6 +8,8 @@
 ------------------
 ### Sprint 1
 
+* [Retrospectiva Inception](https://miro.com/app/board/uXjVPJh8fv0=/)
+
 ------------------
 ### Sprint 2
 ------------------
