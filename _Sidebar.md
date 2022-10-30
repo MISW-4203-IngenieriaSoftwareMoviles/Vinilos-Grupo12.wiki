@@ -15,7 +15,7 @@
   * [Diagrama de Componentes](diagrama-componentes)
   * [Diagrama de Despliegue](diagrama-despliegue)
   * [Diagrama de Dominio](diagrama-dominio)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana3/ModeloEstrategia-pruebas-sprint1.pdf)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/g_castrot_uniandes_edu_co/ES7VVLrcpQFGn51uqvLDbRcBDqcVy8uQ3XUJD-T1nc3mWw?e=ObZA8q)
 
 ------------------
 ### Sprint 2
