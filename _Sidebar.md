@@ -16,6 +16,7 @@
   * [Diagrama de Despliegue](diagrama-despliegue)
   * [Diagrama de Dominio](diagrama-dominio)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/g_castrot_uniandes_edu_co/ES7VVLrcpQFGn51uqvLDbRcBDqcVy8uQ3XUJD-T1nc3mWw?e=ObZA8q)
+* [Resultados de pruebas](Resultados-Pruebas)
 
 ------------------
 ### Sprint 2
