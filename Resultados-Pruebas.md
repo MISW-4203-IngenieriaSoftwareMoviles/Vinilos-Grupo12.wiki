@@ -3,7 +3,7 @@
 ### Pruebas manuales
 
 
-### Pruebas automatizadas
+### Pruebas automatizadas con Espresso
 
 
 ### Reporte de resultados
