@@ -18,6 +18,7 @@
   * [Diagrama de Paquetes](diagrama-paquetes)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/g_castrot_uniandes_edu_co/ES7VVLrcpQFGn51uqvLDbRcBDqcVy8uQ3XUJD-T1nc3mWw?e=ObZA8q)
 * [Resultados de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EX0QQVu0TL9JorAKS-Tv6IwBAbXm-zFcjAusIBJsVb5sGA?e=e7STNW)
+* [APK](apk)
 
 ------------------
 ### Sprint 2
