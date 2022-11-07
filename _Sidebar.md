@@ -18,7 +18,7 @@
   * [Diagrama de Paquetes](diagrama-paquetes)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/g_castrot_uniandes_edu_co/ES7VVLrcpQFGn51uqvLDbRcBDqcVy8uQ3XUJD-T1nc3mWw?e=ObZA8q)
 * [Resultados de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EX0QQVu0TL9JorAKS-Tv6IwBAbXm-zFcjAusIBJsVb5sGA?e=e7STNW)
-* [APK]([https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/[app-debug.apk](https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/app-debug.apk?csf=1&web=1&e=2Wv1VC)?csf=1&web=1&e=2Wv1VC](https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/%5Bapp-debug.apk%5D(https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/app-debug.apk?csf=1&web=1&e=2Wv1VC)?csf=1&web=1&e=2Wv1VC)
+* [APK](https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/[app-debug.apk](https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/app-debug.apk?csf=1&web=1&e=2Wv1VC)?csf=1&web=1&e=2Wv1VC)
 
 ------------------
 ### Sprint 2
