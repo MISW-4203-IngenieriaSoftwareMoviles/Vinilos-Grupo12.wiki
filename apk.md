@@ -1,0 +1,1 @@
+Descargar APK: https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/[app-debug.apk](https://uniandes-my.sharepoint.com/:u:/r/personal/g_castrot_uniandes_edu_co/Documents/QuintoBimestre2022/IngSoftwareMovil/Semana4/app-debug.apk?csf=1&web=1&e=2Wv1VC)?csf=1&web=1&e=2Wv1VC
