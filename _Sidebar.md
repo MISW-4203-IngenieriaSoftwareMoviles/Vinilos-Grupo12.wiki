@@ -22,7 +22,7 @@
 
 ------------------
 ### Sprint 2
-* [Retrospectiva Inception]()
+* [Retrospectiva Sprint 1]()
 * Diseño Arquitectónico
   * [Diagrama de Arquitectura](diagrama-arquitectura)
   * [Diagrama de Contexto](diagrama-contexto)
