@@ -22,6 +22,17 @@
 
 ------------------
 ### Sprint 2
+* [Retrospectiva Inception]()
+* Diseño Arquitectónico
+  * [Diagrama de Arquitectura](diagrama-arquitectura)
+  * [Diagrama de Contexto](diagrama-contexto)
+  * [Diagrama de Componentes](diagrama-componentes)
+  * [Diagrama de Despliegue](diagrama-despliegue)
+  * [Diagrama de Dominio](diagrama-dominio)
+  * [Diagrama de Paquetes](diagrama-paquetes)
+* [Estrategia de pruebas]()
+* [Resultados de pruebas]()
+* [APK]()
 ------------------
 ### Sprint 3
 ------------------
