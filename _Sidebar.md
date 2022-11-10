@@ -30,7 +30,7 @@
   * [Diagrama de Despliegue](diagrama-despliegue-sprint-2)
   * [Diagrama de Dominio](diagrama-dominio)
   * [Diagrama de Paquetes](diagrama-paquetes)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EaFpyH3KxzRLk-BQQ3ciuYMBoE9V_iCL9KyjnHHQcFNwEA?e=A4CkLk)
 * [Resultados de pruebas]()
 * [APK]()
 ------------------
