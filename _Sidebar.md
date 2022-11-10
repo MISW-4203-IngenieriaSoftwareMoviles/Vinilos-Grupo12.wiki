@@ -26,8 +26,8 @@
 * Diseño Arquitectónico
   * [Diagrama de Arquitectura](diagrama-arquitectura)
   * [Diagrama de Contexto](diagrama-contexto)
-  * [Diagrama de Componentes](diagrama-componentes)
-  * [Diagrama de Despliegue](diagrama-despliegue)
+  * [Diagrama de Componentes](diagrama-componentes-sprint2)
+  * [Diagrama de Despliegue](diagrama-despliegue-sprint-2)
   * [Diagrama de Dominio](diagrama-dominio)
   * [Diagrama de Paquetes](diagrama-paquetes)
 * [Estrategia de pruebas]()
