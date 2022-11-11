@@ -22,7 +22,7 @@
 
 ------------------
 ### Sprint 2
-* [Retrospectiva Sprint 1]()
+* [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVPF43J8Y=/)
 * Diseño Arquitectónico
   * [Diagrama de Arquitectura](diagrama-arquitectura)
   * [Diagrama de Contexto](diagrama-contexto)
