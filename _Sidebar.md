@@ -35,7 +35,7 @@
 * [Resultados de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/ERBgcW2sQGBPqUhFGk6jn3EBK-7Iid4LVr6my3Gxcdqz5g?e=J6lwMF)
 * [Desempeño](Desempeño)
 * [Reporte de perfilamiento](Reporte-Perfilamiento)
-* [APK](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/blob/release/app-debug.apk)
+* [APK](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/blob/Release/app-debug.apk)
 * [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/tree/release)
 ------------------
 ### Sprint 3
