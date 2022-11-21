@@ -36,7 +36,7 @@
 * [Desempeño](Desempeño)
 * [Reporte de perfilamiento](Reporte-Perfilamiento)
 * [APK](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/blob/Release/app-debug.apk)
-* [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/tree/release)
+* [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/releases/tag/Sprint2)
 ------------------
 ### Sprint 3
 ------------------
