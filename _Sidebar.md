@@ -32,7 +32,7 @@
   * [Diagrama de Dominio](diagrama-dominio)
   * [Diagrama de Paquetes](diagrama-paquetes)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EaFpyH3KxzRLk-BQQ3ciuYMBoE9V_iCL9KyjnHHQcFNwEA?e=A4CkLk)
-* [Resultados de pruebas]()
+* [Resultados de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/ERBgcW2sQGBPqUhFGk6jn3EBK-7Iid4LVr6my3Gxcdqz5g?e=J6lwMF)
 * [Desempeño](Desempeño)
 * [APK](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/blob/release/app-debug.apk)
 * [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/tree/release)
