@@ -9,7 +9,6 @@
 ### Sprint 1
 
 * [Retrospectiva Inception](https://miro.com/app/board/uXjVPJh8fv0=/)
-* Gráfica Velocidad
 * Diseño Arquitectónico
   * [Diagrama de Arquitectura](diagrama-arquitectura)
   * [Diagrama de Contexto](diagrama-contexto)
@@ -24,6 +23,7 @@
 ------------------
 ### Sprint 2
 * [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVPF43J8Y=/)
+* Gráfica Velocidad
 * Diseño Arquitectónico
   * [Diagrama de Arquitectura](diagrama-arquitectura)
   * [Diagrama de Contexto](diagrama-contexto)
