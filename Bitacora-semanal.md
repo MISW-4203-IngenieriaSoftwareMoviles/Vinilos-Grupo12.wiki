@@ -6,3 +6,4 @@
 | Semana4 | 01/11/2022      | [Enlace del Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/ETBnUptkDcJHp0JIdMbER6MBD4_IDHdCbxRyh6ej4o_0eg?e=YaaN6p) |
 | Semana5 | 08/11/2022      | [Enlace del Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EUg3aI3EhWZHm9FIzg5xRbgBHFsQ0ExDcOZ7kEFlKy8lqQ?e=78fhel) |
 | Semana6 | 15/11/2022      | [Enlace del Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/ETdZegBfjv5Oqf5weLgCzqcBSYY8BZgg8K462pYmOE_tGg?e=FA2B5O) |
+| Semana7 | 22/11/2022      | [Enlace del Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EfSWs5Tzjr9OqvWBJ_kJkNcBpj_8s6yxhRUNYWs8MODAVQ?e=I7jian) |
