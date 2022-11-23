@@ -39,6 +39,22 @@
 * [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/releases/tag/Sprint2)
 ------------------
 ### Sprint 3
+* [Retrospectiva Sprint 2](https://miro.com/app/board/uXjVPApy3d8=/?share_link_id=952716236206)
+* [Gráfica Velocidad Sprint 2](grafica-velocidad-sprint-2)
+* Diseño Arquitectónico
+  * [Diagrama de Arquitectura](diagrama-arquitectura)
+  * [Diagrama de Contexto](diagrama-contexto)
+  * [Diagrama de Componentes](diagrama-componentes-sprint-3)
+  * [Diagrama de Despliegue](diagrama-despliegue-sprint-3)
+  * [Diagrama de Dominio](diagrama-dominio)
+  * [Diagrama de Paquetes](diagrama-paquetes)
+* [Estrategia de pruebas]()
+* [Resultados de pruebas]()
+* [Desempeño](Desempeño-sprint-3)
+* [Accesibilidad](Accesibilidad-sprint-3)
+* [Reporte de perfilamiento](Reporte-Perfilamiento-sprint-3)
+* [APK]()
+* [Release]()
 ------------------
 ### [Sesiones Semanales de equipo](bitacora-semanal)
 ------------------
