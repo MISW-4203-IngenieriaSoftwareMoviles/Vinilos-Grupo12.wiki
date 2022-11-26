@@ -48,7 +48,7 @@
   * [Diagrama de Despliegue](diagrama-despliegue-sprint-3)
   * [Diagrama de Dominio](diagrama-dominio)
   * [Diagrama de Paquetes](diagrama-paquetes)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EUd2OEhh4XRHgwjTdw8C2foBWikXO1uQcBVnmJ5D9KnZsQ?e=iVi31i)
 * [Resultados de pruebas]()
 * [Desempeño](Desempeño-sprint-3)
 * [Accesibilidad](Accesibilidad-sprint-3)
