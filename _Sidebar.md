@@ -53,7 +53,7 @@
 * [Desempeño](Desempeño-sprint-3)
 * [Accesibilidad](Accesibilidad-sprint-3)
 * [Reporte de perfilamiento](Reporte-Perfilamiento-sprint-3)
-* [APK]()
+* [APK](apk)
 * [Release]()
 ------------------
 ### [Sesiones Semanales de equipo](bitacora-semanal)
