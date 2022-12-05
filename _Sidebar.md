@@ -49,7 +49,7 @@
   * [Diagrama de Dominio](diagrama-dominio)
   * [Diagrama de Paquetes](diagrama-paquetes)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EUd2OEhh4XRHgwjTdw8C2foBfhEPsTmyJ2hdRqB55h8Ilw?e=DcjQVV)
-* [Resultados de pruebas]()
+* [Resultados de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/g_castrot_uniandes_edu_co/EckBQJg9_zJBjh32NCyplikBijJeoshGsZxKUAmdlVRcGA?e=6I5BC2)
 * [Desempeño](Desempeño-sprint-3)
 * [Accesibilidad](Accesibilidad-sprint-3)
 * [Reporte de perfilamiento](Reporte-Perfilamiento-sprint-3)
