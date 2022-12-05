@@ -54,7 +54,7 @@
 * [Accesibilidad](Accesibilidad-sprint-3)
 * [Reporte de perfilamiento](Reporte-Perfilamiento-sprint-3)
 * [APK](apk)
-* [Release]()
+* [Release](https://github.com/MISW-4203-IngenieriaSoftwareMoviles/Vinilos-Grupo12/releases/tag/Sprint3)
 ------------------
 ### [Sesiones Semanales de equipo](bitacora-semanal)
 ------------------
